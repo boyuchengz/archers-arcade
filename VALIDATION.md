@@ -1,6 +1,10 @@
-# Validation (v3.1)
+# Validation (v3.2)
 
-Release ROM `ArchersArcade-v3.1.gbc`: 262,144 bytes, SHA-256 `904ede2a717404f4dd7e57cffa94eb907f2fbaf4f6cf4902b80fbccd65a27e0e`.
+Release ROM `ArchersArcade-v3.2.gbc`: 262,144 bytes, SHA-256 `68986ee0d540afa0d46b62bf197e4528299e7e939c1147d2630388d1e02c7fd6`.
+
+v3.2 fixes moving platforms, which froze at the left end of their track. They move half a pixel per frame, so after turning around at the left end they still read as being at it and turned back every frame. Saws and platforms now only turn when moving toward an end. Checked in the emulator on floors 36, 39, 41 and 56: every platform travels its full track both ways and carries the hero. The desktop suites still pass.
+
+## v3.1
 
 v3.1 adds coin rewards (a heart every 50 coins, +10 at full health) and eight hood colours unlocked by the lifetime coin bank. Checked in the emulator: the 50th coin restores a heart, the 100th at full health adds 10, a game over banks the run's coins and announces a newly unlocked hood, the start-screen picker cycles only unlocked hoods and the choice is saved; Prism cycles colours.
 

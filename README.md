@@ -16,7 +16,7 @@ I made it for my ModRetro Chromatic. It also runs on a Game Boy Color, a Game Bo
 
 ## Playing
 
-Download `ArchersArcade-v3.1.gbc` from the [latest release](https://github.com/boyuchengz/archers-arcade/releases/latest). Open it in an emulator (SameBoy, mGBA, Gambatte, BGB and so on), or write it to a flash cartridge that supports MBC5 with a battery save. Records, Elo and unlocks are kept in the save.
+Download `ArchersArcade-v3.2.gbc` from the [latest release](https://github.com/boyuchengz/archers-arcade/releases/latest). Open it in an emulator (SameBoy, mGBA, Gambatte, BGB and so on), or write it to a flash cartridge that supports MBC5 with a battery save. Records, Elo and unlocks are kept in the save.
 
 It's a Color-only ROM, so it won't start on the original grey Game Boy or a Game Boy Pocket.
 
@@ -114,6 +114,7 @@ A few things that took some care:
 
 ## Versions
 
+- **3.2**: moving platforms in Arrow Tower no longer stall at the left end of their track.
 - **3.1**: coins buy back hearts; banked coins unlock hood colours.
 - **3.0**: Arrow Tower, and the cartridge became Archer's Arcade.
 - **2.1**: each Gomoku rival plays at its own strength.

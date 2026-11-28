@@ -287,18 +287,18 @@ void tw_ents_tick(void) BANKED {
         }
         case E_SAW:
             e->x += e->vx;
-            if ((e->x >> 4) >= e->b) { e->x = (int16_t)e->b << 4; e->vx = -e->vx; }
-            if ((e->x >> 4) <= e->a) { e->x = (int16_t)e->a << 4; e->vx = -e->vx; }
+            if (e->vx > 0 && (e->x >> 4) >= e->b) { e->x = (int16_t)e->b << 4; e->vx = -e->vx; }
+            if (e->vx < 0 && (e->x >> 4) <= e->a) { e->x = (int16_t)e->a << 4; e->vx = -e->vx; }
             break;
         case E_SAWV:
             e->y += e->vy;
-            if ((e->y >> 4) >= TW_Y0 + e->b) { e->y = (int16_t)(TW_Y0 + e->b) << 4; e->vy = -e->vy; }
-            if ((e->y >> 4) <= TW_Y0 + e->a) { e->y = (int16_t)(TW_Y0 + e->a) << 4; e->vy = -e->vy; }
+            if (e->vy > 0 && (e->y >> 4) >= TW_Y0 + e->b) { e->y = (int16_t)(TW_Y0 + e->b) << 4; e->vy = -e->vy; }
+            if (e->vy < 0 && (e->y >> 4) <= TW_Y0 + e->a) { e->y = (int16_t)(TW_Y0 + e->a) << 4; e->vy = -e->vy; }
             break;
         case E_PLAT:
             e->x += e->vx;
-            if ((e->x >> 4) >= e->b) { e->x = (int16_t)e->b << 4; e->vx = -e->vx; }
-            if ((e->x >> 4) <= e->a) { e->x = (int16_t)e->a << 4; e->vx = -e->vx; }
+            if (e->vx > 0 && (e->x >> 4) >= e->b) { e->x = (int16_t)e->b << 4; e->vx = -e->vx; }
+            if (e->vx < 0 && (e->x >> 4) <= e->a) { e->x = (int16_t)e->a << 4; e->vx = -e->vx; }
             break;
         case E_CANNON:
             if (e->timer) e->timer--;
